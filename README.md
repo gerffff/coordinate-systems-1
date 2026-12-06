@@ -48,7 +48,7 @@ x = r\sin(\varphi)\cos(\theta),\quad
 ### Клонування та запуск
 
 ```bash
-git clone https://github.com/ВАШ_ЛОГІН/coordinate-models-lab1.git
+git clone https://github.com/ваш_логін/coordinate-models-lab1.git
 cd coordinate-models-lab1
 ```
 
