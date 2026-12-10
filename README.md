@@ -29,11 +29,9 @@
 
 Перетворення зі сферичних координат у декартові виконується за формулами:
 
-\[
-x = r\sin(\varphi)\cos(\theta),\quad
- y = r\sin(\varphi)\sin(\theta),\quad
- z = r\cos(\varphi),
-\]
+x = r * sin(φ) * cos(θ) <br>
+y = r * sin(φ) * sin(θ) <br>
+z = r * cos(φ)
 
 де `θ` — `azimuth`, а `φ` — `polar_angle`.
 
